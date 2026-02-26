@@ -1,0 +1,9 @@
+[2026-02-26 23:25:51] [SUCCESS] 获取项目: Fork并克隆项目成功
+[2026-02-26 23:25:56] [SUCCESS] 阅读代码: 项目分析完成
+[2026-02-26 23:25:56] [INFO] 项目类型: MCP服务端项目 (FastMCP 2.0)
+[2026-02-26 23:25:56] [INFO] 编程语言: Python
+[2026-02-26 23:25:56] [INFO] 传输协议: stdio, HTTP
+[2026-02-26 23:25:56] [INFO] 工具数量: 14个MCP工具
+[2026-02-26 23:26:18] [INFO] 本地测试: 修改pyproject.toml完成，新包名: iflow-mcp_jzoooooon-trendradar-mcp
+[2026-02-26 23:27:55] [SUCCESS] 本地测试: 测试通过，共14个MCP工具
+[2026-02-26 23:27:55] [INFO] 本地测试: 启动命令: python -m mcp_server.server
